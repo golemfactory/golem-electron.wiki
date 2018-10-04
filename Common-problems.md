@@ -65,10 +65,13 @@ Error: error: 1114\\?\C:\electron\node_modules\scrypt\build\Release\scrypt.node
 ```
 
 #### Description
-???
+Web3 packages required Windows Build Tools on Windows machines.
 
 #### Resolution
-???  
+- Run terminal with administrator privileges
+- Type `npm --add-python-to-path='true' install --global --production windows-build-tools`
+And re-build packages with `npm rebuild`
+
 Workaround: run production mode (`npm run compile` & `npm run start:prod`) instead of developer mode (`npm run start:app` & `npm run start`)
 
 #### Found
